@@ -1,6 +1,6 @@
 # Personal Portfolio Website — Hitesh Nayak
 
-![Portfolio Preview](./preview.jpg)
+![Portfolio Preview](./html%20css%20portfolio/preview.jpg)
 
 A modern, dark-themed personal portfolio website built with **HTML5** and **CSS3**, showcasing my frontend development profile, bio, resume download action, and social links.
 
